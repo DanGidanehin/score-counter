@@ -1,0 +1,88 @@
+@font-face {
+  font-family: "Segmented";
+  src: url("fonts/Segment7Standard.otf") format("opentype");
+}
+
+body {
+  background-color: #19234b;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 4rem;
+}
+
+#main_container {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 32px;
+}
+
+.score_card_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 8px;
+  gap: 8px;
+}
+
+.score_title {
+  margin: 0;
+  font-size: 3rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.score_container {
+  background-color: black;
+  min-width: 113px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  border-radius: 8px;
+}
+
+.score {
+  font-size: 4rem;
+  font-family: Segmented, Arial, Helvetica, sans-serif;
+  color: #f5516e;
+  margin: 0.75rem 0 0 0;
+  text-shadow:
+    0 0 8px #ff0055,
+    0 0 15px #ff0055;
+}
+
+.buttons_container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  background: none;
+  border: 2px solid gray;
+  font-family: Segmented, Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  color: gray;
+  padding: 0.75rem 1rem 0.5rem;
+  border-radius: 8px;
+}
+
+.button:hover {
+  border-color: white;
+  color: white;
+  scale: 0.95;
+}
+
+.button:active {
+  border-color: white;
+  color: white;
+  scale: 1.05;
+}
